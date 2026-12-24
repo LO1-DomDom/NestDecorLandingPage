@@ -5,11 +5,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>
-    NestDecor – Ứng dụng AI Gợi ý Trang trí Phòng | CO3043 Release v1.0.0
+    NestDecor – Ứng dụng AI Gợi ý Trang trí Phòng | CO3043 Release v1.0.1
   </title>
   <!-- Tailwind CSS CDN -->
-  <script src="tailwind.config.js"></script>
   <script src="https://cdn.tailwindcss.com"></script>
+  <script src="tailwind.config.js"></script>
+  <meta name="description" content="NestDecor: từ ảnh phòng đến phương án mua sắm theo ngân sách. Ứng dụng Android miễn phí của nhóm L01-DomDom, CO3043." />
   <link rel="stylesheet" href="styles.css" />
   <!-- Google Fonts: Plus Jakarta Sans & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -25,16 +26,13 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-2">
       <!-- Logo & Brand -->
       <a href="#" class="flex items-center space-x-2.5 shrink-0">
-        <div
-          class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-tr from-emerald-600 to-teal-400 flex items-center justify-center text-white font-heading font-bold text-lg sm:text-xl shadow-md shadow-emerald-500/20">
-          N
-        </div>
+        <span class="brand-mark" role="img" aria-label="Logo NestDecor"></span>
         <span class="font-heading font-extrabold text-xl sm:text-2xl tracking-tight text-slate-900">Nest<span
             class="text-emerald-600">Decor</span></span>
       </a>
 
       <!-- Nav Links / Quick CTA -->
-      <nav class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-600">
+      <nav class="hidden xl:flex items-center space-x-6 text-sm font-medium text-slate-600">
         <a href="#status" class="hover:text-emerald-600 transition-colors">Trạng thái</a>
         <a href="#features" class="hover:text-emerald-600 transition-colors">Tính năng</a>
         <a href="#showcase" class="hover:text-emerald-600 transition-colors">Ảnh app thật</a>
@@ -61,7 +59,7 @@
           <div
             class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-semibold mb-5">
             <span class="w-2 h-2 rounded-full bg-emerald-600 animate-pulse"></span>
-            <span>CO3043 · Assignment 3: Release &amp; Evaluation (v1.0.0)</span>
+            <span>CO3043 · Assignment 3: Release &amp; Evaluation (v1.0.1)</span>
           </div>
 
           <h1
@@ -73,13 +71,13 @@
           <p class="text-base sm:text-xl text-slate-600 mb-6 sm:mb-8 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
             Từ một bức ảnh căn phòng đến danh sách sản phẩm vừa túi tiền.
             NestDecor nhận diện đồ vật hiện có, cân đối theo ngân sách, gợi ý
-            sản phẩm thực tế và hiển thị vị trí bố trí trực quan trên ảnh
-            phòng.
+            sản phẩm có thông tin giá và đường dẫn mua hàng, cùng các điểm gợi ý bố trí trực quan
+            trên ảnh phòng.
           </p>
           <p class="text-sm text-slate-500 mb-6 max-w-2xl mx-auto lg:mx-0">
-            Phiên bản Android APK thử nghiệm (v1.0.0) đã phát hành. Ảnh phòng
-            chỉ được gửi lên máy chủ để phân tích bằng Gemini AI và tìm kiếm
-            sản phẩm sau khi bạn xác nhận đồng ý.
+            Phiên bản Android APK thử nghiệm (v1.0.1) đã phát hành. Sau khi bạn đồng ý,
+            ảnh và yêu cầu được gửi qua máy chủ đến Gemini để phân tích;
+            SerpAPI nhận từ khóa tìm sản phẩm.
           </p>
 
           <div
@@ -106,10 +104,11 @@
         <!-- Hero Visual / Banner -->
         <div class="lg:col-span-5 relative">
           <div
-            class="relative mx-auto w-full max-w-md rounded-2xl shadow-2xl shadow-slate-900/10 border-4 sm:border-8 border-white bg-white overflow-hidden aspect-[4/3]">
-            <img src="./img/Gemini_Generated_Image_88fzr888fzr888fz.png" alt="NestDecor – AI-Powered Room Decoration"
-              class="w-full h-full object-cover scale-110 origin-center" />
+            class="relative mx-auto w-full max-w-2xl rounded-2xl shadow-xl shadow-slate-900/10 border-4 border-white bg-white overflow-hidden">
+            <img src="./img/app-flow.png" alt="Ba bước sử dụng NestDecor: chụp ảnh phòng, cá nhân hóa ngân sách và phong cách, xem gợi ý sản phẩm và vị trí trên ảnh phòng"
+              width="2900" height="1500" class="w-full h-auto block" />
           </div>
+          <p class="mt-3 text-center text-xs text-slate-500">Minh họa luồng sử dụng bằng ảnh chụp thực tế trên Android.</p>
         </div>
       </div>
     </div>
@@ -125,18 +124,18 @@
             Trạng thái phát hành (Release Status)
           </span>
           <h2 class="font-heading font-bold text-2xl sm:text-3xl mb-2">
-            Đã phát hành bản dựng Android APK v1.0.0 &amp; Đang đánh giá người dùng (Assignment 3)
+            Android APK v1.0.1 — Phát hành &amp; Đánh giá người dùng (Assignment 3)
           </h2>
           <p class="text-emerald-100/90 text-sm sm:text-base leading-relaxed">
             Ứng dụng di động Expo / React Native đã hoàn thiện luồng phân tích
             3 bước (Nhận diện đồ vật &rarr; Xác nhận nhu cầu &rarr; Đề xuất
             sản phẩm &amp; vị trí đặt), lưu bản nháp cục bộ khi gián đoạn và
-            kết nối API backend. Nhóm đang phát hành APK thử nghiệm để thu
-            thập đánh giá thực tế từ người dùng.
+            kết nối API backend. Bản v1.0.1 bổ sung cấu hình PostHog và Sentry
+            để hỗ trợ thu thập sự kiện sử dụng và lỗi trong quá trình đánh giá thực tế.
           </p>
           <div class="mt-4 flex flex-wrap gap-2.5 text-xs">
             <span class="px-3 py-1 rounded-full bg-emerald-950/70 border border-emerald-700/60 text-emerald-200">
-              Phiên bản: <strong class="text-white">v1.0.0</strong>
+              Phiên bản: <strong class="text-white">v1.0.1</strong>
             </span>
             <span class="px-3 py-1 rounded-full bg-emerald-950/70 border border-emerald-700/60 text-emerald-200">
               Nền tảng: <strong class="text-white">Android APK</strong> (com.domdom.nestdecor)
@@ -231,8 +230,8 @@
           Tính năng đã triển khai trên NestDecor
         </h2>
         <p class="text-slate-600 text-base sm:text-lg">
-          Quy trình hoàn chỉnh từ chụp ảnh phòng đến danh sách mua sắm tối ưu
-          ngân sách và phục hồi khi gián đoạn.
+          Từ chụp ảnh phòng đến phương án mua sắm trong ngân sách, với tiến trình rõ ràng
+          và khả năng tiếp tục bản nháp khi gián đoạn.
         </p>
       </div>
 
@@ -267,8 +266,9 @@
           </h3>
           <p class="text-slate-600 text-sm leading-relaxed">
             Thiết lập ngân sách (VND), số lượng món, phong cách và yêu cầu
-            riêng. Hệ thống tìm kiếm lặp qua Google Shopping (SerpAPI), hiển
-            thị tiến trình theo thời gian thực và tự lưu nháp khi gián đoạn.
+            riêng. Xác nhận danh sách nhu cầu trước khi hệ thống tìm và chọn từng
+            sản phẩm theo ưu tiên qua Google Shopping (SerpAPI).
+            Theo dõi tiến trình và tiếp tục bản nháp khi gián đoạn.
           </p>
         </div>
         <div class="bg-white p-6 sm:p-8 rounded-2xl shadow-sm border border-slate-200">
@@ -289,6 +289,13 @@
           </p>
         </div>
       </div>
+      <aside class="mt-6 sm:mt-8 p-5 rounded-xl bg-white border border-slate-200 text-sm text-slate-600 leading-relaxed">
+        <strong class="text-slate-900">Lưu ý khi sử dụng:</strong>
+        Phương án ban đầu không vượt ngân sách nhưng có thể thiếu món nếu không tìm được sản phẩm phù hợp;
+        ứng dụng sẽ hiển thị cảnh báo. Bạn có thể thử lựa chọn vượt ngân sách nhưng cần điều chỉnh về trong giới hạn
+        và còn ít nhất một món để lưu. Giá và tồn kho có thể thay đổi; tổng tiền chưa tính phí vận chuyển.
+        Điểm đánh dấu chỉ là gợi ý vị trí, không phải mô phỏng 3D hay xác nhận kích thước thực tế.
+      </aside>
     </div>
   </section>
 
@@ -304,48 +311,47 @@
           Trải nghiệm thực tế trên NestDecor
         </h2>
         <p class="text-slate-600 text-base sm:text-lg">
-          Các màn hình chính trong phiên bản phát hành Assignment 3 (đang cập
-          nhật ảnh chụp trực tiếp từ bản dựng APK trên Android).
+          Các màn hình sử dụng thực tế của ứng dụng trong một ví dụ khác:
+          lựa chọn ảnh phòng, cá nhân hóa, theo dõi tiến trình và xem phương án mua sắm.
         </p>
       </div>
 
-      <!-- Lưu ý: Thay thế các tệp ảnh trong ./img/ bằng ảnh chụp màn hình APK thật -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
         <!-- Màn hình 1 -->
         <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200 flex flex-col items-center text-center">
-          <div class="w-full aspect-[9/16] bg-slate-200 rounded-xl mb-3 sm:mb-4 overflow-hidden">
+          <div class="w-full aspect-[9/20] bg-slate-200 rounded-xl mb-3 sm:mb-4 overflow-hidden">
             <img src="./img/page1.jpg" alt="Màn hình Trang chủ – Làm mới không gian trên NestDecor"
-              class="w-full h-full object-cover" />
+              class="w-full h-full object-contain" loading="lazy" />
           </div>
           <span class="font-heading font-semibold text-sm text-slate-800">1. Trang chủ &amp; Chọn ảnh</span>
           <span class="text-xs text-slate-500 mt-1">Chụp/chọn ảnh phòng hoặc tiếp tục bản nháp</span>
         </div>
         <!-- Màn hình 2 -->
         <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200 flex flex-col items-center text-center">
-          <div class="w-full aspect-[9/16] bg-slate-200 rounded-xl mb-3 sm:mb-4 overflow-hidden">
+          <div class="w-full aspect-[9/20] bg-slate-200 rounded-xl mb-3 sm:mb-4 overflow-hidden">
             <img src="./img/page2.jpg" alt="Màn hình Xác nhận đồ hiện có và cá nhân hóa kế hoạch"
-              class="w-full h-full object-cover" />
+              class="w-full h-full object-contain" loading="lazy" />
           </div>
           <span class="font-heading font-semibold text-sm text-slate-800">2. Xác nhận đồ &amp; Ngân sách</span>
           <span class="text-xs text-slate-500 mt-1">Chọn Giữ/Thay/Bỏ, phong cách và số lượng món</span>
         </div>
         <!-- Màn hình 3 -->
         <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200 flex flex-col items-center text-center">
-          <div class="w-full aspect-[9/16] bg-slate-200 rounded-xl mb-3 sm:mb-4 overflow-hidden">
+          <div class="w-full aspect-[9/20] bg-slate-200 rounded-xl mb-3 sm:mb-4 overflow-hidden">
             <img src="./img/page3.jpg" alt="Màn hình Tiến trình phân tích và tìm kiếm sản phẩm"
-              class="w-full h-full object-cover" />
+              class="w-full h-full object-contain" loading="lazy" />
           </div>
           <span class="font-heading font-semibold text-sm text-slate-800">3. Tiến trình tìm &amp; cân đối</span>
           <span class="text-xs text-slate-500 mt-1">Theo dõi tìm kiếm theo nhu cầu &amp; phục hồi gián đoạn</span>
         </div>
         <!-- Màn hình 4 -->
         <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200 flex flex-col items-center text-center">
-          <div class="w-full aspect-[9/16] bg-slate-200 rounded-xl mb-3 sm:mb-4 overflow-hidden">
+          <div class="w-full aspect-[9/20] bg-slate-200 rounded-xl mb-3 sm:mb-4 overflow-hidden">
             <img src="./img/page4.jpg" alt="Màn hình Phương án mua sắm và vị trí đặt trên ảnh phòng"
-              class="w-full h-full object-cover" />
+              class="w-full h-full object-contain" loading="lazy" />
           </div>
           <span class="font-heading font-semibold text-sm text-slate-800">4. Phương án &amp; Mua sắm</span>
-          <span class="text-xs text-slate-500 mt-1">Điểm gợi ý trên ảnh, thay thế món &amp; lưu kế hoạch</span>
+          <span class="text-xs text-slate-500 mt-1">Điểm gợi ý trên ảnh, sản phẩm và tổng chi phí</span>
         </div>
       </div>
     </div>
@@ -366,8 +372,8 @@
               Tải NestDecor APK (v1.0.1)
             </h2>
             <p class="text-slate-600 text-sm sm:text-base mb-6 leading-relaxed">
-              Bản phát hành chính thức cho giai đoạn đánh giá Assignment 3
-              trên GitHub Releases. Hỗ trợ thiết bị Android.
+              Bản phát hành cho giai đoạn đánh giá Assignment 3 trên GitHub Releases.
+              Ứng dụng miễn phí dành cho Android.
             </p>
 
             <div class="space-y-2.5 text-sm text-slate-600 mb-6">
@@ -385,7 +391,7 @@
               </div>
               <div class="flex items-center justify-between py-2">
                 <span>Yêu cầu</span>
-                <span class="font-semibold text-slate-900">Kết nối Internet để phân tích AI</span>
+                <span class="font-semibold text-slate-900">Internet để phân tích AI và tìm sản phẩm</span>
               </div>
             </div>
 
@@ -397,6 +403,7 @@
               </svg>
               <span>Tải APK từ GitHub Releases</span>
             </a>
+            <p class="mt-4 text-xs text-slate-500 leading-relaxed">Backend chạy trên Render; lần đầu truy cập sau thời gian không hoạt động có thể cần chờ lâu hơn. Nếu phân tích thất bại, hãy kiểm tra mạng và thử lại.</p>
           </div>
         </div>
 
@@ -423,7 +430,7 @@
                 <p class="text-sm text-slate-600 leading-relaxed">
                   Nhấn nút <strong>Tải APK từ GitHub Releases</strong> bên
                   cạnh, chọn tệp <code class="text-xs bg-slate-100 px-1.5 py-0.5 rounded">.apk</code> trong phần Assets
-                  của bản phát hành mới nhất.
+                  của bản phát hành mới nhất (không tải nhầm Source code ZIP).
                 </p>
               </div>
             </div>
@@ -537,14 +544,27 @@
         <a href="https://www.figma.com/design/QbiFEOW5ieXY9SAoHRHzXv/NestDecor?m=auto&amp;t=uTJp0UEeaLUILp7N-6"
           target="_blank" rel="noopener noreferrer"
           class="w-full sm:w-auto px-6 sm:px-8 py-4 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 font-semibold text-white transition-all flex items-center justify-center space-x-2">
-          <span>Thiết kế Figma</span>
+          <span>Figma (Prototype Assignment 2)</span>
         </a>
         <a href="https://www.behance.net/gallery/258665367/NestDecor-On-Device-AI-Interior-Design-App" target="_blank"
           rel="noopener noreferrer"
           class="w-full sm:w-auto px-6 sm:px-8 py-4 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 font-semibold text-white transition-all flex items-center justify-center space-x-2">
-          <span>Behance Case Study</span>
+          <span>Behance (Assignment 2)</span>
+        </a>
+        <a href="https://github.com/LO1-DomDom/NestDecor/wiki" target="_blank" rel="noopener noreferrer"
+          class="w-full sm:w-auto px-6 sm:px-8 py-4 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 font-semibold text-white transition-all flex items-center justify-center space-x-2">
+          <span>Wiki dự án</span>
+        </a>
+        <a href="https://github.com/orgs/LO1-DomDom/projects/1" target="_blank" rel="noopener noreferrer"
+          class="w-full sm:w-auto px-6 sm:px-8 py-4 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 font-semibold text-white transition-all flex items-center justify-center space-x-2">
+          <span>GitHub Project</span>
         </a>
       </div>
+      <p class="mt-6 text-sm text-slate-300 leading-relaxed">
+        <a class="underline hover:text-white" href="https://github.com/LO1-DomDom/NestDecor/blob/main/docs/API_STATE_CONTRACT.md">API &amp; State Contract</a>
+        · <a class="underline hover:text-white" href="https://github.com/LO1-DomDom/NestDecor/blob/main/docs/MONITORING.md">Monitoring &amp; User Testing</a>
+        · <a class="underline hover:text-white" href="https://github.com/LO1-DomDom/NestDecor/blob/main/AI_ASSISTANCE.md">AI Assistance</a>
+      </p>
     </div>
   </section>
 
@@ -556,7 +576,7 @@
         &copy; 2026 NestDecor · Nhóm L01-DomDom · CO3043 – Mobile Application
         Development
       </p>
-      <p>Phiên bản phát hành: v1.0.0 (Assignment 3)</p>
+      <p>Phiên bản phát hành: v1.0.1 (Assignment 3)</p>
     </div>
   </footer>
 </body>

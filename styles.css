@@ -15,3 +15,19 @@ body {
   background-color: #10b981;
   color: #ffffff;
 }
+
+/* Reuse the existing brand artwork; display the emblem without its wordmark. */
+.brand-mark {
+  display: block;
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.65rem;
+  background: white url("./img/Gemini_Generated_Image_88fzr888fzr888fz.png") no-repeat;
+  background-size: 205%;
+  background-position: 50% 34%;
+}
+
+section[id] {
+  scroll-margin-top: 5rem;
+}
